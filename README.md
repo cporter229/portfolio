@@ -1,6 +1,6 @@
-# Portfolio
+# Here is my Portfolio
 
-Personal portfolio website: https://github.com/cporter229/portfolio
+Personal portfolio website: https://cporter229.github.io/portfolio/ 
 
 ## What I changed
 
